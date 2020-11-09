@@ -1,4 +1,4 @@
-# Editing Git commit 사용 정책
+# Git commit 사용 정책
 
 ## 공통 규칙 
 1. **최대한 한글로 작성**
