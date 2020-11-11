@@ -4,3 +4,10 @@
 |---|---|
 |1|[2020-11-04 회의록](https://github.com/devpedia0/watchapedia-backend/wiki/2020-11-04-%ED%9A%8C%EC%9D%98%EB%A1%9D)|
 |2|[2020-11-09 회의록](https://github.com/devpedia0/watchapedia-backend/wiki/2020-11-09-%ED%9A%8C%EC%9D%98%EB%A1%9D)|
+
+### 개발문서
+
+|No|설명|
+|---|---|
+|1|[Git commit 사용 정책](https://github.com/devpedia0/watchapedia-backend/wiki/Git-commit-사용-정책)|
+|2|[공통 에러핸들링 가이드](https://github.com/devpedia0/watchapedia-backend/wiki/공통-에러핸들링-가이드)|
