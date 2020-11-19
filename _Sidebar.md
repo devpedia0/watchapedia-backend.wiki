@@ -12,3 +12,4 @@
 |---|---|
 |1|[Git commit 사용 정책](https://github.com/devpedia0/watchapedia-backend/wiki/Git-commit-사용-정책)|
 |2|[공통 에러핸들링 가이드](https://github.com/devpedia0/watchapedia-backend/wiki/공통-에러핸들링-가이드)|
+|3|[테스팅 전략](https://github.com/devpedia0/watchapedia-backend/wiki/%ED%85%8C%EC%8A%A4%ED%8C%85-%EC%A0%84%EB%9E%B5)|
